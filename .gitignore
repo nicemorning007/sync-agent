@@ -1,0 +1,30 @@
+# Common
+dist
+node_modules
+.eslintcache
+vite.config.*.timestamp*
+
+# MacOS
+.DS_Store
+
+# Local env files
+*.local
+
+# Logs
+*.log
+
+# Use the pnpm
+package-lock.json
+yarn.lock
+
+.idea
+.vscode
+
+types/auto/components.d.ts
+types/auto/auto-imports.d.ts
+
+src/common/assets/styles/tokens/generated/
+.yalc/*
+yalc.lock
+.trae/*
+skills-lock.json

@@ -1,0 +1,20 @@
+{
+  "name": "sync-agent",
+  "version": "1.1.4",
+  "description": "Sync agent sessions through WebDAV.",
+  "type": "module",
+  "bin": {
+    "sync-agent": "./bin/sync-agent.js"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "check": "node --check ./bin/sync-agent.js",
+    "pack:latest": "node ./scripts/pack-latest.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "blessed": "^0.1.81"
+  }
+}
